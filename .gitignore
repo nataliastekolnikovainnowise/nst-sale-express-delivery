@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Odoo
+*.log
+*.pot
+*.swp
+
+# VSCode/PyCharm
+.vscode/
+.idea/
